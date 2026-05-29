@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@300;400;500;600&family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  --font-serif-cinzel: 'Cinzel', serif;
+  --font-serif-playfair: 'Playfair Display', serif;
+  --font-sans-inter: 'Inter', sans-serif;
+  --font-mono-jb: 'JetBrains Mono', monospace;
+}
+
+/* Base style reset for Leaflet map integration in custom styled divs */
+.leaflet-container {
+  font-family: 'Inter', sans-serif;
+  background-color: transparent !important;
+}
+
+/* Add custom animations for poster render modes */
+@keyframes dash {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.route-path-animated {
+  stroke-dasharray: 8, 8;
+  animation: dash 30s linear infinite;
+}
+
+/* Hide leaflet attribution in exported poster card elements if desired, or styled cleanly */
+.custom-poster-map .leaflet-control-attribution {
+  background: rgba(255, 255, 255, 0.7) !important;
+  color: #666;
+  font-size: 8px !important;
+  border-radius: 4px;
+  border: none !important;
+}

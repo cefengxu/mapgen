@@ -1,0 +1,6 @@
+{
+  "name": "行程路线地图生成器",
+  "description": "一款面向旅行社和个人出行的行程路线地图生成器。支持中英文混合批量输入多个出行地点，自动定位多点并进行顺序连线，定制原汁原味艺术化地图海报，完美支持导出高清晰度路线切片与宣传文案配图。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
